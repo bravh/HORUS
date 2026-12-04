@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HORUS · Cabinet design and manufacturing</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HORUS">
+<meta property="og:title" content="HORUS · Cabinet design and manufacturing">
+<meta property="og:description" content="Design kitchens, cabinets and rooms, show them in 3D and make the machine programs, with an AI assistant inside the program.">
+<meta property="og:url" content="https://bravh.github.io/HORUS/en/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://bravh.github.io/HORUS/thumb-v2.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="HORUS: software to design kitchens, cabinets and rooms, show them to the client in 3D, and produce cut lists, labels and machine programs, with an AI assistant that works inside the program.">
+<meta name="referrer" content="no-referrer">
+<link rel="alternate" hreflang="he" href="../index.html">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- The emblem, drawn from the owner's logo picture (ui/src/brand/HorusMark.tsx): the coordinates are that picture's pixels. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs><g id="emblem">
+    <g fill="none" stroke-linejoin="round">
+      <polyline points="431,129 287,86 344,177 431,189.5" stroke="#779dba" stroke-width="7.5"/>
+      <polyline points="564,129 708,86 651,177 564,189.5" stroke="#779dba" stroke-width="7.5"/>
+      <path d="M381.5 196.5 Q497.5 259.5 613.5 196.5" stroke="#8dbdd8" stroke-width="4.5" stroke-linecap="round"/>
+      <polygon points="497.5,53.3 538.2,130 497.5,206.7 456.8,130" stroke="#9bddf9" stroke-width="5" stroke-linejoin="miter"/>
+      <polygon points="497.5,90 514.5,128.5 497.5,167 480.5,128.5" fill="#a9e9ff" stroke="none"/>
+    </g>
+  </g>
+  <g id="emblem-bold">
+    <g fill="none" stroke-linejoin="round">
+      <polyline points="431,129 287,86 344,177 431,189.5" stroke="#779dba" stroke-width="13"/>
+      <polyline points="564,129 708,86 651,177 564,189.5" stroke="#779dba" stroke-width="13"/>
+      <path d="M381.5 196.5 Q497.5 259.5 613.5 196.5" stroke="#8dbdd8" stroke-width="8" stroke-linecap="round"/>
+      <polygon points="497.5,53.3 538.2,130 497.5,206.7 456.8,130" stroke="#9bddf9" stroke-width="9" stroke-linejoin="miter"/>
+      <polygon points="497.5,90 514.5,128.5 497.5,167 480.5,128.5" fill="#a9e9ff" stroke="none"/>
+    </g>
+  </g></defs>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brandlink" href="#top" aria-label="HORUS"><svg viewBox="270 40 455 200" aria-hidden="true"><use href="#emblem-bold"/></svg><b>HORUS</b></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#ai">Assistant</a>
+      <a href="#design">Design</a>
+      <a href="#cabinets">Cabinets</a>
+      <a href="#production">Production</a>
+      <a href="#films">Videos</a>
+      <a href="#trial">Trial</a>
+    </nav>
+    <a class="lang" href="../index.html" hreflang="he" lang="he">עברית</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="lockup" role="img" aria-label="HORUS, DESIGN INTELLIGENCE">
+        <svg viewBox="270 40 455 200" aria-hidden="true"><use href="#emblem"/></svg>
+        <div class="word" aria-hidden="true">HORUS</div>
+        <div class="tag" aria-hidden="true">DESIGN INTELLIGENCE</div>
+      </div>
+      <h1>Cabinet design, from the room to the machine program</h1>
+      <p class="lead">One program to design kitchens, cabinets and rooms, show them to the client in 3D, and produce cut lists, labels and machine programs. An AI assistant works inside the program and can do anything you can do on screen.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/bravh/HORUS/releases/latest/download/HORUS-Trial.zip"><svg aria-hidden="true"><use href="#i-down"/></svg>Download the trial</a>
+        <a class="btn ghost" href="#films"><svg aria-hidden="true"><use href="#i-play"/></svg>Watch the video</a>
+      </div>
+      <p class="note">For interior designers, carpenters, architects and cabinet shops. In Hebrew and English.</p>
+    </div>
+    <div class="hero-media">
+      <video src="../assets/video/loop-room.mp4" poster="../assets/video/loop-room.jpg" autoplay muted loop playsinline preload="metadata" aria-label="A kitchen in 3D in the HORUS design screen"></video>
+    </div>
+  </div>
+</section>
+
+<div class="flow" aria-label="The order of work">
+  <div class="wrap">
+    <ol>
+      <li><b>Client and specification</b></li>
+      <li><b>Room design</b></li>
+      <li><b>Cabinets and parts</b></li>
+      <li><b>Presentation and rendering</b></li>
+      <li><b>Nesting and machine programs</b></li>
+      <li><b>Reports, labels and purchasing</b></li>
+    </ol>
+  </div>
+</div>
+
+<!-- ============ THE ASSISTANT ============ -->
+<section class="band dark" id="ai">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">AI assistant</p>
+      <h2>Ask in plain words, and the job is built in the program</h2>
+      <p>The assistant connects to HORUS through an MCP server that comes with the program. It works on the same job that is open on screen, and you see every change it makes. Every change can be undone, and sending to outside systems or to machines stays a press of the user.</p>
+    </div>
+
+    <div class="feature">
+      <div>
+        <h3>A new job from a sketch</h3>
+        <p>Attach a hand sketch or a plan, and the assistant builds the room, the walls and the cabinets from it. It asks only what the sketch leaves unclear, and checks the result against the source.</p>
+      </div>
+      <figure class="shot"><button type="button"><img src="../assets/img/ai-sketch.jpg" alt="A hand sketch of a kitchen beside the kitchen built from it in 3D in HORUS" loading="lazy" width="1440" height="810"></button><figcaption>A hand sketch and the kitchen the assistant built from it</figcaption></figure>
+    </div>
+
+    <div class="cards" style="margin-top:64px">
+      <article class="card">
+        <figure class="shot tall"><button type="button"><img src="../assets/img/ai-review.jpg" style="object-position:50% 45%" alt="A list of notes and problems from the planning check" loading="lazy" width="720" height="1280"></button></figure>
+        <div class="body"><h3>Planning check</h3><p>Before every change the assistant checks the plan: clearances, appliances, electric and water points. A change that adds a planning error is not made.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot tall"><button type="button"><img src="../assets/img/ai-docs.jpg" style="object-position:50% 50%" alt="A PDF attached to the job and read in the program" loading="lazy" width="720" height="1280"></button></figure>
+        <div class="body"><h3>Documents in the job</h3><p>A plan or document attached to the job is read, and every size keeps its source. When sources disagree, production waits until someone decides.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot tall"><button type="button"><img src="../assets/img/ai-plan.jpg" style="object-position:50% 88%" alt="A cabinet marked &quot;updated by the AI assistant&quot; in the design" loading="lazy" width="720" height="1280"></button></figure>
+        <div class="body"><h3>See what changed</h3><p>A cabinet the assistant changed is marked in the design, and the changes made automatically are listed. The assistant also reads an existing job, explains it and finds problems.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot"><button type="button"><img src="../assets/img/ai-library.jpg" alt="A hardware item added to the library with its drilling" loading="lazy" width="1440" height="810"></button></figure>
+        <div class="body"><h3>The library</h3><p>Adds materials, hardware with its drilling, construction methods and door styles to the library, and tries new hardware on a cabinet before it is saved.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot"><button type="button"><img src="../assets/img/ai-learn.jpg" alt="A sample machine program compared with the program HORUS writes" loading="lazy" width="1440" height="810"></button></figure>
+        <div class="body"><h3>Learning a machine</h3><p>Learns a machine from the files it receives today: opening and closing lines, tool change, drill head and axis frame. What is not known is asked, and no existing setting changes without approval.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot"><button type="button"><img src="../assets/img/ai-control.jpg" alt="The HORUS jobs screen with a sample customer's job" loading="lazy" width="1440" height="810"></button></figure>
+        <div class="body"><h3>Everything on screen</h3><p>Anything you can do on screen you can ask the assistant to do: rooms, cabinets, fronts, materials, specification and reports.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DESIGN ============ -->
+<section class="band" id="design">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Design</p>
+      <h2>The room, the walls and the cabinets in one place</h2>
+      <p>Drag and snap, or type an exact size. Each room in a job is its own workspace, and the 3D view, the plan and the wall elevation are the same design.</p>
+    </div>
+
+    <div class="feature">
+      <div>
+        <h3>Room design</h3>
+        <ul>
+          <li>Walls with two faces, curved walls too, windows, doors, electric and water points.</li>
+          <li>Cabinets placed by drag and snap or by typed size. Fill a wall, or plan a kitchen automatically.</li>
+          <li>Jobs imported from <span class="ltr">.cvj</span> and <span class="ltr">.ordx</span> files and from measuring files, with their sections and fronts.</li>
+          <li>Four looks: lines, colours, textures and full rendering, with the maker's decor picture.</li>
+        </ul>
+      </div>
+      <figure class="shot"><button type="button"><img src="../assets/img/room.jpg" alt="A kitchen in 3D in the design screen" loading="lazy" width="1440" height="810"></button><figcaption>Room design in 3D</figcaption></figure>
+    </div>
+
+    <div class="feature flip">
+      <div>
+        <h3>Wall elevation</h3>
+        <p>Every wall is shown with all its dimensions. Select a cabinet, opening or point, change a size by dragging or typing, and the neighbours snap. Opening marks, end panels and fillers are shown as they will be built.</p>
+      </div>
+      <figure class="shot"><button type="button"><img src="../assets/img/elevation.jpg" alt="A wall elevation with dimensions and a cabinet card" loading="lazy" width="1440" height="810"></button><figcaption>Wall elevation with dimensions</figcaption></figure>
+    </div>
+
+    <div class="feature">
+      <div>
+        <h3>Walk through the room</h3>
+        <p>Walk through the room at eye height. Doors and drawers open with a press, and a door that hits something stops and says what. Materials change in place, for one part, a cabinet or the room.</p>
+      </div>
+      <figure class="shot"><button type="button"><img src="../assets/img/walk-drawer.jpg" alt="Walking through the kitchen with a drawer open" loading="lazy" width="1440" height="810"></button><figcaption>Walking through the room, a drawer and a door open</figcaption></figure>
+    </div>
+
+    <div class="cards" style="margin-top:64px">
+      <article class="card">
+        <figure class="shot"><button type="button"><img src="../assets/img/render.jpg" alt="A rendering of a kitchen with routed oak fronts" loading="lazy" width="1576" height="766"></button></figure>
+        <div class="body"><h3>Rendering</h3><p>A photographic rendering of the room with the real materials and the routed profiles of the fronts, in high resolution. AI rendering is available with a provider's key.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot tall"><button type="button"><img src="../assets/img/tour.jpg" style="object-position:50% 35%" alt="Saved views for a walk-through video" loading="lazy" width="720" height="1280"></button></figure>
+        <div class="body"><h3>Walk-through video</h3><p>Save views, with doors and drawers open or closed, and export a video file with music to show the client.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot"><button type="button"><img src="../assets/img/lighting.jpg" alt="LED light profiles in cabinets" loading="lazy" width="1440" height="810"></button></figure>
+        <div class="body"><h3>LED lighting</h3><p>Makers' light profiles inside the cabinet: the groove is routed in the part, and the length goes on the bill of materials.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot"><button type="button"><img src="../assets/img/elemcuts.jpg" alt="A backsplash cut around a socket" loading="lazy" width="1440" height="810"></button></figure>
+        <div class="body"><h3>Cut-outs around points</h3><p>A socket, switch or drain behind a backsplash or cabinet is cut out to its size. A backsplash beside a window is cut around it.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot"><button type="button"><img src="../assets/img/walk.jpg" alt="A kitchen in the full rendering look" loading="lazy" width="1440" height="810"></button></figure>
+        <div class="body"><h3>Light and surroundings</h3><p>In the full look, set the sun, the time of day, ceiling lamps and wall colours, and they are kept with the room.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot"><button type="button"><img src="../assets/img/render-result.jpg" alt="A rendering result of a kitchen" loading="lazy" width="820" height="452"></button></figure>
+        <div class="body"><h3>Not only kitchens</h3><p>Wardrobes and closets, bedrooms and bathrooms, with the same tools, and several rooms in one job.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CABINETS ============ -->
+<section class="band alt" id="cabinets">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Cabinets</p>
+      <h2>Every cabinet is built the way it will be made</h2>
+      <p>A cabinet is built from the specification: construction method, materials, hardware and door style. The specification is set for the project, the room and the cabinet, and every row says where its value comes from.</p>
+    </div>
+
+    <div class="feature">
+      <div>
+        <h3>Editing a cabinet by its sections</h3>
+        <ul>
+          <li>Fronts, drawers and openings; each section is selected and defined on its own, with typed sizes and equal sizes.</li>
+          <li>Inner drawers, shelves, partitions, fillers, end panels and wall fit.</li>
+          <li>Free parts anywhere in the cabinet, turned and joined on every edge.</li>
+        </ul>
+      </div>
+      <figure class="shot"><button type="button"><img src="../assets/img/cabinet.jpg" alt="A drawer cabinet in the cabinet view with fronts in the material's colours" loading="lazy" width="1440" height="810"></button><figcaption>Cabinet view</figcaption></figure>
+    </div>
+
+    <div class="feature flip">
+      <div>
+        <h3>Hardware by the maker's data</h3>
+        <p>Hinges, lift mechanisms, drawers and runners from Blum, Hettich, Grass, Häfele, Salice and Kesseböhmer, with their article numbers and drilling. A hinge is calculated from the plate on the side panel, and a lift mechanism is chosen by the maker's tables, the front's weight and the cabinet's height.</p>
+      </div>
+      <figure class="shot"><button type="button"><img src="../assets/img/lift.jpg" alt="A cabinet with a lift-up front and its mechanism" loading="lazy" width="1440" height="810"></button><figcaption>A lift-up front with the mechanism chosen for it</figcaption></figure>
+    </div>
+
+    <div class="cards" style="margin-top:64px">
+      <article class="card">
+        <figure class="shot"><button type="button"><img src="../assets/img/routed-doors.jpg" alt="Two routed doors in 3D" loading="lazy" width="1440" height="810"></button></figure>
+        <div class="body"><h3>Routed doors</h3><p>The door in 3D is the computed cut of the cutters in the tool set. Frames, glass, aluminium and flutes too.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot tall"><button type="button"><img src="../assets/img/catalog.jpg" style="object-position:50% 42%" alt="A materials catalogue by maker" loading="lazy" width="720" height="1280"></button></figure>
+        <div class="body"><h3>Materials from the makers</h3><p>Board makers' catalogues with the code, finish, thickness, sheet size and decor picture.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot"><button type="button"><img src="../assets/img/customparts.jpg" alt="A free part in a cabinet" loading="lazy" width="1440" height="810"></button></figure>
+        <div class="body"><h3>Free parts and rules</h3><p>A free part anywhere in the cabinet, turned and joined on every edge. No-code rules add parts, operations and hardware, and formulas take care of repeated changes.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRODUCTION ============ -->
+<section class="band" id="production">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Production</p>
+      <h2>From the design to the machine program</h2>
+      <p>The same data that was designed goes to nesting, machine programs, labels and reports. When the design changes, everything follows.</p>
+    </div>
+
+    <div class="feature">
+      <div>
+        <h3>Nesting</h3>
+        <ul>
+          <li>Parts laid out on sheets with grain direction, grain-matched fronts, small parts and offcuts.</li>
+          <li>Two-sided sheets: one face for drilling, the other for routing and cutting out.</li>
+          <li>Edge clearance per tool or tool set, and small parts cut first.</li>
+        </ul>
+      </div>
+      <figure class="shot"><button type="button"><img src="../assets/img/nesting.jpg" alt="Parts laid out on a sheet" loading="lazy" width="1440" height="810"></button><figcaption>Sheet layout</figcaption></figure>
+    </div>
+
+    <div class="feature flip">
+      <div>
+        <h3>Simulation and machine programs</h3>
+        <p>A 3D simulation of the routing before the sheet goes on the machine. Programs for routers with drill heads, point-to-point drilling machines, panel saws and edge banders, and templates for each machine's own format. Every export writes a checklist for the operator.</p>
+      </div>
+      <figure class="shot"><button type="button"><img src="../assets/img/simulation.jpg" alt="A simulation of routing doors on a sheet" loading="lazy" width="1440" height="810"></button><figcaption>Routing simulation</figcaption></figure>
+    </div>
+
+    <div class="cards" style="margin-top:64px">
+      <article class="card">
+        <figure class="shot tall"><button type="button"><img src="../assets/img/planset.jpg" style="object-position:50% 55%" alt="A plan set on the phone" loading="lazy" width="720" height="1280"></button></figure>
+        <div class="body"><h3>Plan set</h3><p>Top view and elevations with dimension lines for every tier of cabinets, sized to the page and to scale, with layers and colours to choose, for print and DXF.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot tall"><button type="button"><img src="../assets/img/nesthand.jpg" style="object-position:50% 40%" alt="Parts placed by hand on a sheet" loading="lazy" width="720" height="1280"></button></figure>
+        <div class="body"><h3>Nesting by hand</h3><p>Drag a part anywhere on the sheet. A part placed wrong turns red with the reason, and that sheet is not exported until it is fixed.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot tall"><button type="button"><img src="../assets/img/plansheets.jpg" style="object-position:50% 62%" alt="Drawing sheets the user manages" loading="lazy" width="720" height="1280"></button></figure>
+        <div class="body"><h3>Your own sheets</h3><p>Add, arrange and change sheets in the plan set, and draw lines, dimensions and notes on them.</p></div>
+      </article>
+    </div>
+
+    <div class="cols">
+      <div><h3>Labels</h3><p>A label editor and a label per machine, with the part's picture, the edge-band letters and its place on the sheet. A drilling machine reads the code on the label.</p></div>
+      <div><h3>Reports</h3><p>Cut lists, parts, hardware and edge bands, and a report designer for your own pages.</p></div>
+      <div><h3>Shop floor and purchasing</h3><p>Runs and stages, remaking one part, delivery to the machines' folders, and orders per vendor through the ERP. Sending is always the user's press.</p></div>
+      <div><h3>Users and network</h3><p>User accounts with rights per area, a server computer and workstations.</p></div>
+      <div><h3>Updates</h3><p>The program finds a new version by itself and updates with one press. The previous version is kept.</p></div>
+      <div><h3>Backups</h3><p>Versions of every job, a recycle bin, a backup before every wide change, and a full system backup to move to another computer.</p></div>
+      <div><h3>Guide in the program</h3><p>Guided tours that show every area of the program step by step.</p></div>
+      <div><h3>Phone</h3><p>The same program at phone width, from the shop's computer over the local network.</p></div>
+      <div><h3>Checked before every update</h3><p>When an update could change a machine program or a cut size, the old and new versions run the same job and every file is compared.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FILMS ============ -->
+<section class="band dark" id="films">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Videos</p>
+      <h2>The program at work</h2>
+      <p>Everything in the videos was filmed in the program itself.</p>
+    </div>
+    <div class="videos">
+      <figure class="video">
+        <div class="frame"><video controls preload="none" playsinline poster="../assets/video/short-en.jpg"><source src="../assets/video/short-en.mp4" type="video/mp4"></video></div>
+        <figcaption><b>HORUS in one minute</b><span class="meta">1:00 · English</span></figcaption>
+      </figure>
+      <figure class="video">
+        <div class="frame"><video controls preload="none" playsinline poster="../assets/video/film-en.jpg"><source src="../assets/video/film-en.mp4" type="video/mp4"></video></div>
+        <figcaption><b>The full film</b><span class="meta">5:22 · English · the assistant, design, cabinets and production</span></figcaption>
+      </figure>
+    </div>
+    <div class="credit">
+      Music in the videos:
+      <span class="ltr">An Epic Story by MaxKoMusic | <a href="https://maxkomusic.com/" rel="noopener noreferrer">https://maxkomusic.com/</a><br>
+      Music promoted by <a href="https://www.chosic.com/free-music/all/" rel="noopener noreferrer">https://www.chosic.com/free-music/all/</a><br>
+      Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)<br>
+      <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener noreferrer">https://creativecommons.org/licenses/by-sa/3.0/</a></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LICENCES ============ -->
+<section class="band alt" id="licences">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Licences</p>
+      <h2>Three licences, by who works in the program</h2>
+      <p>Each licence has five levels, and each level includes the one before it. The assistant is included in every licence. The licence lives in your account: sign in with email and password, and the program works up to 14 days without internet.</p>
+    </div>
+    <div class="plans">
+      <article class="plan">
+        <h3>Interior designer</h3>
+        <p class="who">For those who design and present</p>
+        <p>Kitchens and rooms, 3D and walking through the room, rendering, plans to print and the AI assistant.</p>
+      </article>
+      <article class="plan">
+        <h3>Carpenter</h3>
+        <p class="who">For those who design and build</p>
+        <p>The designer's tools, plus construction methods, door styles and the hardware library, cut lists, labels and nesting.</p>
+      </article>
+      <article class="plan">
+        <h3>Complete licence</h3>
+        <p class="who">For the whole factory</p>
+        <p>The carpenter's tools, plus the router and further machines, machine learning, shop floor, ERP and purchasing.</p>
+      </article>
+    </div>
+    <p class="plans-note">You choose the licence and the level in the request you send from inside the program. <a href="trial.html">How to request a trial</a></p>
+  </div>
+</section>
+
+<!-- ============ TRIAL ============ -->
+<section class="band dark" id="trial">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Trial</p>
+      <h2>Start with the trial</h2>
+      <p>The trial comes with a ready library: materials, hardware, construction methods and door styles.</p>
+    </div>
+    <div class="trial">
+      <div>
+      <ol class="steps">
+        <li><b>Download and extract</b><p>Download the ZIP file and extract all of it into a folder.</p></li>
+        <li><b>Install</b><p>Double-click <span class="ltr">Install.cmd</span>. No administrator rights are needed. HORUS opens at the end of the installation, with a desktop shortcut.</p></li>
+        <li><b>Request a trial</b><p>In the program's licence screen, enter an email and a password and send a request. Once it is approved, the trial is open for 14 days.</p></li>
+        <li><b>Work</b><p>Sign in with the email and password you chose. At the end of the trial you can request a licence from the same screen, and nothing is deleted.</p></li>
+      </ol>
+      <a class="btn ghost req-link" href="trial.html">Request a trial: all the details</a>
+      </div>
+      <div class="trial-box">
+        <h3>Open in the trial</h3>
+        <ul>
+          <li>Designing rooms, kitchens, wardrobes, bathrooms and bedrooms</li>
+          <li>3D, walking through the room, walk-through video and rendering</li>
+          <li>Plans and elevations with dimensions to print, and the plan set</li>
+          <li>Makers' catalogues, job import and customers</li>
+          <li>The assistant: a job from a sketch, changes, review and reading documents</li>
+        </ul>
+        <a class="btn primary" href="https://github.com/bravh/HORUS/releases/latest/download/HORUS-Trial.zip"><svg aria-hidden="true"><use href="#i-down"/></svg>Download the trial</a>
+        <p class="small">For a 64-bit PC. The shop and factory tools are shown in the trial and marked as closed, with the name of the licence that opens them. On the first start the computer may warn about a program downloaded from the internet: press "More info", then "Run anyway".</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="lockup mini" role="img" aria-label="HORUS, DESIGN INTELLIGENCE" style="margin:0">
+      <svg viewBox="270 40 455 200" aria-hidden="true"><use href="#emblem"/></svg>
+      <div class="word" aria-hidden="true">HORUS</div>
+      <div class="tag" aria-hidden="true">DESIGN INTELLIGENCE</div>
+    </div>
+    <div>
+      <h4>Licence</h4>
+      <p>A trial and a licence are requested from inside HORUS, on the licence screen.</p>
+      <a class="btn foot" href="trial.html">Request a licence</a>
+    </div>
+    <p class="legal">HORUS · DESIGN INTELLIGENCE · BY BoRa_Dev. The makers' names and trademarks on this page belong to their owners and appear only to identify the products in the library. This page uses no cookies, stores no data and loads nothing from other sites.</p>
+  </div>
+</footer>
+
+<div class="viewer" role="dialog" aria-modal="true" aria-label="Picture"><button type="button">Close ✕</button><img alt=""><p></p></div>
+<script src="../assets/site.js"></script>
+</body>
+</html>

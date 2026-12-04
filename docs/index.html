@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HORUS · תכנון וייצור ארונות</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HORUS">
+<meta property="og:title" content="HORUS · תכנון וייצור ארונות">
+<meta property="og:description" content="תכנון מטבחים, ארונות וחדרים, הצגה ללקוח בתלת־ממד ותוכניות למכונות, עם עוזר בינה מלאכותית בתוך התוכנה.">
+<meta property="og:url" content="https://bravh.github.io/HORUS/">
+<meta property="og:locale" content="he_IL">
+<meta property="og:image" content="https://bravh.github.io/HORUS/thumb-v2.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="artifact-thumbnail" href="thumb-v2.png">
+<meta name="description" content="HORUS: תוכנה לתכנון מטבחים, ארונות וחדרים, להצגה ללקוח בתלת־ממד ולהפקת רשימות חיתוך, מדבקות ותוכניות למכונות, עם עוזר בינה מלאכותית שעובד בתוך התוכנה.">
+<meta name="referrer" content="no-referrer">
+<link rel="alternate" hreflang="en" href="en/index.html">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+
+<!-- The emblem, drawn from the owner's logo picture (ui/src/brand/HorusMark.tsx): the coordinates are that picture's pixels. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs><g id="emblem">
+    <g fill="none" stroke-linejoin="round">
+      <polyline points="431,129 287,86 344,177 431,189.5" stroke="#779dba" stroke-width="7.5"/>
+      <polyline points="564,129 708,86 651,177 564,189.5" stroke="#779dba" stroke-width="7.5"/>
+      <path d="M381.5 196.5 Q497.5 259.5 613.5 196.5" stroke="#8dbdd8" stroke-width="4.5" stroke-linecap="round"/>
+      <polygon points="497.5,53.3 538.2,130 497.5,206.7 456.8,130" stroke="#9bddf9" stroke-width="5" stroke-linejoin="miter"/>
+      <polygon points="497.5,90 514.5,128.5 497.5,167 480.5,128.5" fill="#a9e9ff" stroke="none"/>
+    </g>
+  </g>
+  <g id="emblem-bold">
+    <g fill="none" stroke-linejoin="round">
+      <polyline points="431,129 287,86 344,177 431,189.5" stroke="#779dba" stroke-width="13"/>
+      <polyline points="564,129 708,86 651,177 564,189.5" stroke="#779dba" stroke-width="13"/>
+      <path d="M381.5 196.5 Q497.5 259.5 613.5 196.5" stroke="#8dbdd8" stroke-width="8" stroke-linecap="round"/>
+      <polygon points="497.5,53.3 538.2,130 497.5,206.7 456.8,130" stroke="#9bddf9" stroke-width="9" stroke-linejoin="miter"/>
+      <polygon points="497.5,90 514.5,128.5 497.5,167 480.5,128.5" fill="#a9e9ff" stroke="none"/>
+    </g>
+  </g></defs>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brandlink" href="#top" aria-label="HORUS"><svg viewBox="270 40 455 200" aria-hidden="true"><use href="#emblem-bold"/></svg><b>HORUS</b></a>
+    <nav class="nav" aria-label="ניווט">
+      <a href="#ai">העוזר</a>
+      <a href="#design">תכנון</a>
+      <a href="#cabinets">ארונות</a>
+      <a href="#production">ייצור</a>
+      <a href="#films">סרטונים</a>
+      <a href="#trial">גרסת ניסיון</a>
+    </nav>
+    <a class="lang" href="en/index.html" hreflang="en" lang="en">English</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="lockup" role="img" aria-label="HORUS, DESIGN INTELLIGENCE">
+        <svg viewBox="270 40 455 200" aria-hidden="true"><use href="#emblem"/></svg>
+        <div class="word" aria-hidden="true">HORUS</div>
+        <div class="tag" aria-hidden="true">DESIGN INTELLIGENCE</div>
+      </div>
+      <h1>תכנון ארונות, מהחדר ועד תוכנית המכונה</h1>
+      <p class="lead">תוכנה אחת לתכנון מטבחים, ארונות וחדרים, להצגה ללקוח בתלת־ממד, ולהפקת רשימות חיתוך, מדבקות ותוכניות למכונות. עוזר בינה מלאכותית עובד בתוך התוכנה ויכול לבצע כל פעולה שעושים במסך.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/bravh/HORUS/releases/latest/download/HORUS-Trial.zip"><svg aria-hidden="true"><use href="#i-down"/></svg>הורדת גרסת ניסיון</a>
+        <a class="btn ghost" href="#films"><svg aria-hidden="true"><use href="#i-play"/></svg>צפייה בסרטון</a>
+      </div>
+      <p class="note">למעצבי פנים, לנגרים, לאדריכלים ולמפעלי ארונות. בעברית ובאנגלית.</p>
+    </div>
+    <div class="hero-media">
+      <video src="assets/video/loop-room.mp4" poster="assets/video/loop-room.jpg" autoplay muted loop playsinline preload="metadata" aria-label="מטבח בתלת־ממד במסך התכנון של HORUS"></video>
+    </div>
+  </div>
+</section>
+
+<div class="flow" aria-label="סדר העבודה">
+  <div class="wrap">
+    <ol>
+      <li><b>לקוח ומפרט</b></li>
+      <li><b>תכנון החדר</b></li>
+      <li><b>ארונות וחלקים</b></li>
+      <li><b>הצגה ורינדור</b></li>
+      <li><b>נסטינג ותוכניות למכונה</b></li>
+      <li><b>דוחות, מדבקות ורכש</b></li>
+    </ol>
+  </div>
+</div>
+
+<!-- ============ THE ASSISTANT ============ -->
+<section class="band dark" id="ai">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">עוזר בינה מלאכותית</p>
+      <h2>מבקשים במילים, והעבודה נבנית בתוכנה</h2>
+      <p>העוזר מתחבר ל־HORUS דרך שרת MCP שמגיע עם התוכנה. הוא עובד על אותה עבודה שפתוחה במסך, ורואים כל שינוי שהוא עושה. כל שינוי שלו ניתן לביטול, ושליחה למערכות חיצוניות או למכונות נשארת לחיצה של המשתמש.</p>
+    </div>
+
+    <div class="feature">
+      <div>
+        <h3>עבודה חדשה משרטוט</h3>
+        <p>מצרפים שרטוט יד או תוכנית, והעוזר בונה ממנה חדר, קירות וארונות. הוא שואל רק את מה שלא ברור בשרטוט, ובודק את התוצאה מול המקור.</p>
+      </div>
+      <figure class="shot"><button type="button"><img src="assets/img/ai-sketch.jpg" alt="שרטוט יד של מטבח לצד המטבח שנבנה ממנו בתלת־ממד ב־HORUS" loading="lazy" width="1440" height="810"></button><figcaption>שרטוט יד והמטבח שהעוזר בנה ממנו</figcaption></figure>
+    </div>
+
+    <div class="cards" style="margin-top:64px">
+      <article class="card">
+        <figure class="shot tall"><button type="button"><img src="assets/img/ai-review.jpg" style="object-position:50% 45%" alt="רשימת הערות ובעיות של בדיקת התכנון" loading="lazy" width="720" height="1280"></button></figure>
+        <div class="body"><h3>בדיקת תכנון</h3><p>לפני כל שינוי העוזר בודק את התכנון: מרווחים, מכשירים, נקודות חשמל ומים. שינוי שמוסיף שגיאת תכנון אינו מתבצע.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot tall"><button type="button"><img src="assets/img/ai-docs.jpg" style="object-position:50% 50%" alt="מסמך PDF שצורף לעבודה ונקרא בתוכנה" loading="lazy" width="720" height="1280"></button></figure>
+        <div class="body"><h3>מסמכים בעבודה</h3><p>תוכנית או מסמך שמצורפים לעבודה נקראים, ולכל מידה נשמר המקור שלה. כשמקורות סותרים זה את זה, הייצור נעצר עד שמחליטים.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot tall"><button type="button"><img src="assets/img/ai-plan.jpg" style="object-position:50% 88%" alt="ארון שסומן &quot;עודכן על ידי עוזר AI&quot; בתכנון" loading="lazy" width="720" height="1280"></button></figure>
+        <div class="body"><h3>רואים מה השתנה</h3><p>ארון שהעוזר שינה מסומן בתכנון, והשינויים שנעשו אוטומטית מופיעים ברשימה. העוזר גם קורא עבודה קיימת, מסביר אותה ומוצא בעיות.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot"><button type="button"><img src="assets/img/ai-library.jpg" alt="פריט פרזול שנוסף לספרייה עם הקידוחים שלו" loading="lazy" width="1440" height="810"></button></figure>
+        <div class="body"><h3>הספרייה</h3><p>מוסיף לספרייה חומרים, פרזול עם הקידוחים שלו, שיטות בנייה וסגנונות דלת, ובודק פרזול חדש על ארון לפני שהוא נשמר.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot"><button type="button"><img src="assets/img/ai-learn.jpg" alt="השוואה בין תוכנית מכונה לדוגמה לבין התוכנית ש־HORUS כותב" loading="lazy" width="1440" height="810"></button></figure>
+        <div class="body"><h3>לימוד מכונה</h3><p>לומד מכונה מהקבצים שהיא מקבלת היום: שורות פתיחה וסיום, החלפת כלי, ראש קידוח ומסגרת צירים. מה שאינו ידוע נשאל, ושום הגדרה קיימת אינה משתנה בלי אישור.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot"><button type="button"><img src="assets/img/ai-control.jpg" alt="מסך העבודות של HORUS עם עבודה של לקוחה לדוגמה" loading="lazy" width="1440" height="810"></button></figure>
+        <div class="body"><h3>כל מה שבמסך</h3><p>כל פעולה שאפשר לעשות במסך אפשר לבקש מהעוזר: חדרים, ארונות, חזיתות, חומרים, מפרט ודוחות.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DESIGN ============ -->
+<section class="band" id="design">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">תכנון</p>
+      <h2>החדר, הקירות והארונות במקום אחד</h2>
+      <p>גוררים ומצמידים, או מקלידים מידה מדויקת. כל חדר בעבודה הוא סביבת עבודה נפרדת, ותכנון בתלת־ממד, בתוכנית ובחזית קיר הוא אותו תכנון.</p>
+    </div>
+
+    <div class="feature">
+      <div>
+        <h3>תכנון החדר</h3>
+        <ul>
+          <li>קירות עם שני צדדים, גם קשתיים, חלונות, דלתות, נקודות חשמל ומים.</li>
+          <li>הצבת ארונות בגרירה והצמדה, או במידה מוקלדת. מילוי קיר ותכנון מטבח אוטומטי.</li>
+          <li>ייבוא עבודות מקובצי <span class="ltr">.cvj</span> ו־<span class="ltr">.ordx</span> ומקובצי מדידה, עם החלוקה והחזיתות שלהם.</li>
+          <li>ארבעה מראות: קווים, צבעים, טקסטורה ורינדור מלא, עם תמונת הדקור של היצרן.</li>
+        </ul>
+      </div>
+      <figure class="shot"><button type="button"><img src="assets/img/room.jpg" alt="מטבח בתלת־ממד במסך התכנון" loading="lazy" width="1440" height="810"></button><figcaption>תכנון החדר בתלת־ממד</figcaption></figure>
+    </div>
+
+    <div class="feature flip">
+      <div>
+        <h3>חזית קיר</h3>
+        <p>כל קיר מוצג עם כל המידות. בוחרים ארון, פתח או נקודה, משנים מידה בגרירה או בהקלדה, והשכנים נצמדים. סימוני הפתיחה, דפנות הגמר ופסי המילוי מוצגים כפי שייבנו.</p>
+      </div>
+      <figure class="shot"><button type="button"><img src="assets/img/elevation.jpg" alt="חזית קיר עם מידות וכרטיס ארון" loading="lazy" width="1440" height="810"></button><figcaption>חזית קיר עם מידות</figcaption></figure>
+    </div>
+
+    <div class="feature">
+      <div>
+        <h3>הליכה בתוך החדר</h3>
+        <p>הולכים בחדר בגובה העיניים. דלתות ומגירות נפתחות בלחיצה, ודלת שפוגעת במשהו נעצרת ואומרת במה. חומרים מוחלפים במקום, לחלק אחד, לארון או לחדר.</p>
+      </div>
+      <figure class="shot"><button type="button"><img src="assets/img/walk-drawer.jpg" alt="הליכה בתוך המטבח עם מגירה פתוחה" loading="lazy" width="1440" height="810"></button><figcaption>הליכה בחדר, מגירה ודלת פתוחות</figcaption></figure>
+    </div>
+
+    <div class="cards" style="margin-top:64px">
+      <article class="card">
+        <figure class="shot"><button type="button"><img src="assets/img/render.jpg" alt="רינדור של מטבח עם חזיתות אלון מכורסמות" loading="lazy" width="1576" height="766"></button></figure>
+        <div class="body"><h3>רינדור</h3><p>רינדור מצולם של החדר עם החומרים והחריטות האמיתיים של החזיתות, ברזולוציה גבוהה. אפשר גם רינדור AI עם מפתח של ספק.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot tall"><button type="button"><img src="assets/img/tour.jpg" style="object-position:50% 35%" alt="מבטים שמורים לסרטון הליכה" loading="lazy" width="720" height="1280"></button></figure>
+        <div class="body"><h3>סרטון הליכה</h3><p>שומרים מבטים, עם דלתות ומגירות פתוחות או סגורות, ומייצאים מהם קובץ וידאו עם מוזיקה להצגה ללקוח.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot"><button type="button"><img src="assets/img/lighting.jpg" alt="פסי תאורת LED בארונות" loading="lazy" width="1440" height="810"></button></figure>
+        <div class="body"><h3>תאורת LED</h3><p>פרופילי תאורה של יצרנים בתוך הארון: החריץ נחרט בחלק, והאורך נכנס לכתב הכמויות.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot"><button type="button"><img src="assets/img/elemcuts.jpg" alt="חיפוי קיר עם חיתוך סביב שקע" loading="lazy" width="1440" height="810"></button></figure>
+        <div class="body"><h3>חיתוכים סביב נקודות</h3><p>שקע, מתג או ניקוז מאחורי חיפוי או ארון נחתכים לפי המידה שלהם. חיפוי ליד חלון נחתך סביבו.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot"><button type="button"><img src="assets/img/walk.jpg" alt="מטבח במראה רינדור מלא" loading="lazy" width="1440" height="810"></button></figure>
+        <div class="body"><h3>אור וסביבה</h3><p>במראה המלא קובעים שמש, שעה ביום, תאורת תקרה וצבע קירות, והם נשמרים בחדר.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot"><button type="button"><img src="assets/img/render-result.jpg" alt="תוצאת רינדור של מטבח" loading="lazy" width="820" height="452"></button></figure>
+        <div class="body"><h3>לא רק מטבחים</h3><p>ארונות קיר ובגדים, חדרי שינה ואמבטיה, עם אותם כלים, ובאותה עבודה כמה חדרים.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CABINETS ============ -->
+<section class="band alt" id="cabinets">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">ארונות</p>
+      <h2>כל ארון נבנה כפי שהוא ייוצר</h2>
+      <p>הארון נבנה מהמפרט: שיטת הבנייה, החומרים, הפרזול וסגנון הדלת. המפרט נקבע לפרויקט, לחדר ולארון, וכל שורה אומרת מאיפה הערך שלה מגיע.</p>
+    </div>
+
+    <div class="feature">
+      <div>
+        <h3>עריכת ארון לפי חלקים</h3>
+        <ul>
+          <li>חלוקה לחזיתות, מגירות ותאים, כל חלק נבחר ומוגדר בנפרד, מידות מוקלדות והשוואת מידות.</li>
+          <li>מגירות פנימיות, מדפים, מחיצות, פסי מילוי, דפנות גמר והתאמה לקיר.</li>
+          <li>חלקים חופשיים בכל מקום בארון, מסובבים ומחוברים בכל צלע.</li>
+        </ul>
+      </div>
+      <figure class="shot"><button type="button"><img src="assets/img/cabinet.jpg" alt="ארון מגירות במבט ארון עם החזיתות בצבעי החומר" loading="lazy" width="1440" height="810"></button><figcaption>מבט ארון</figcaption></figure>
+    </div>
+
+    <div class="feature flip">
+      <div>
+        <h3>פרזול לפי נתוני היצרן</h3>
+        <p>צירים, מנגנוני הרמה, מגירות ומסילות של Blum, Hettich, Grass, Häfele, Salice ו־Kesseböhmer, עם מספרי הקטלוג והקידוחים שלהם. ציר מחושב מהפלטה שעל הדופן, ומנגנון הרמה נבחר לפי טבלאות היצרן, משקל החזית וגובה הארון.</p>
+      </div>
+      <figure class="shot"><button type="button"><img src="assets/img/lift.jpg" alt="ארון עם חזית מתרוממת ומנגנון הרמה" loading="lazy" width="1440" height="810"></button><figcaption>חזית מתרוממת עם המנגנון שנבחר</figcaption></figure>
+    </div>
+
+    <div class="cards" style="margin-top:64px">
+      <article class="card">
+        <figure class="shot"><button type="button"><img src="assets/img/routed-doors.jpg" alt="שתי דלתות מכורסמות בתלת־ממד" loading="lazy" width="1440" height="810"></button></figure>
+        <div class="body"><h3>דלתות מכורסמות</h3><p>הדלת בתלת־ממד היא החיתוך המחושב של הכרסומים מסט הכלים. גם מסגרות, זכוכית, אלומיניום וחריצים.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot tall"><button type="button"><img src="assets/img/catalog.jpg" style="object-position:50% 42%" alt="קטלוג חומרים לפי יצרן" loading="lazy" width="720" height="1280"></button></figure>
+        <div class="body"><h3>חומרים מהיצרנים</h3><p>קטלוגים של יצרני לוחות עם הקוד, הגימור, העובי, מידת הלוח ותמונת הדקור.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot"><button type="button"><img src="assets/img/customparts.jpg" alt="חלק חופשי בארון" loading="lazy" width="1440" height="810"></button></figure>
+        <div class="body"><h3>חלקים חופשיים וכללים</h3><p>חלק חופשי בכל מקום בארון, מסובב ומחובר בכל צלע. כללים בלי קוד מוסיפים חלקים, פעולות ופרזול, ונוסחאות מטפלות בשינויים שחוזרים.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRODUCTION ============ -->
+<section class="band" id="production">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">ייצור</p>
+      <h2>מהתכנון לתוכנית המכונה</h2>
+      <p>אותם נתונים שתוכננו עוברים לנסטינג, לתוכניות למכונות, למדבקות ולדוחות. כשהתכנון משתנה, הכול מתעדכן.</p>
+    </div>
+
+    <div class="feature">
+      <div>
+        <h3>נסטינג</h3>
+        <ul>
+          <li>סידור החלקים על הלוחות עם כיוון סיבים, התאמת סיבים בין חזיתות, חלקים קטנים ושאריות.</li>
+          <li>לוחות דו־צדדיים: צד אחד לקידוחים, הצד השני לכרסום ולחיתוך.</li>
+          <li>מרווח מהקצה לפי כלי או סט כלים, וחלקים קטנים שנחתכים ראשונים.</li>
+        </ul>
+      </div>
+      <figure class="shot"><button type="button"><img src="assets/img/nesting.jpg" alt="פריסת חלקים על לוח" loading="lazy" width="1440" height="810"></button><figcaption>פריסת הלוחות</figcaption></figure>
+    </div>
+
+    <div class="feature flip">
+      <div>
+        <h3>סימולציה ותוכניות למכונות</h3>
+        <p>סימולציה בתלת־ממד של הכרסום לפני שהלוח עולה למכונה. תוכניות לכרסומת עם ראש קידוח, למכונות קידוח, למסור פנלים ולמכונות קנטים, ותבניות לפורמט של כל מכונה. ליד כל ייצוא נכתבת רשימת בדיקה למפעיל.</p>
+      </div>
+      <figure class="shot"><button type="button"><img src="assets/img/simulation.jpg" alt="סימולציה של כרסום דלתות על לוח" loading="lazy" width="1440" height="810"></button><figcaption>סימולציית כרסום</figcaption></figure>
+    </div>
+
+    <div class="cards" style="margin-top:64px">
+      <article class="card">
+        <figure class="shot tall"><button type="button"><img src="assets/img/planset.jpg" style="object-position:50% 55%" alt="סט שרטוטים בטלפון" loading="lazy" width="720" height="1280"></button></figure>
+        <div class="body"><h3>סט שרטוטים</h3><p>מבט על וחזיתות עם קווי מידה לכל שכבת ארונות, בגודל דף ובקנה מידה, עם שכבות וצבעים לבחירה, להדפסה ול־DXF.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot tall"><button type="button"><img src="assets/img/nesthand.jpg" style="object-position:50% 40%" alt="סידור ידני של חלקים על לוח" loading="lazy" width="720" height="1280"></button></figure>
+        <div class="body"><h3>סידור ידני</h3><p>גוררים חלק לכל מקום על הלוח. חלק שהונח לא נכון נצבע באדום עם הסיבה, וייצוא של לוח כזה נעצר עד שמתקנים.</p></div>
+      </article>
+      <article class="card">
+        <figure class="shot tall"><button type="button"><img src="assets/img/plansheets.jpg" style="object-position:50% 62%" alt="גיליונות שרטוט שהמשתמש מנהל" loading="lazy" width="720" height="1280"></button></figure>
+        <div class="body"><h3>גיליונות משלכם</h3><p>מוסיפים, מסדרים ומשנים גיליונות בסט השרטוטים, ומציירים עליהם קווים, מידות והערות.</p></div>
+      </article>
+    </div>
+
+    <div class="cols">
+      <div><h3>מדבקות</h3><p>עורך מדבקות ומדבקה לכל מכונה, עם תמונת החלק, אותיות הקנטים והמקום על הלוח. מכונת קידוח קוראת את הקוד שעל המדבקה.</p></div>
+      <div><h3>דוחות</h3><p>רשימות חיתוך, חלקים, פרזול וקנטים, ומעצב דוחות לדפים משלכם.</p></div>
+      <div><h3>רצפת ייצור ורכש</h3><p>ריצות ושלבים, תיקון של חלק אחד, מסירה לתיקיות המכונות, והזמנות לפי ספק דרך מערכת ה־ERP. שליחה היא תמיד לחיצה של המשתמש.</p></div>
+      <div><h3>משתמשים ורשת</h3><p>חשבונות משתמשים עם הרשאות לכל תחום, מחשב שרת ותחנות עבודה.</p></div>
+      <div><h3>עדכונים</h3><p>התוכנה מוצאת גרסה חדשה בעצמה ומעדכנת בלחיצה. הגרסה הקודמת נשמרת בצד.</p></div>
+      <div><h3>גיבויים</h3><p>גרסאות לכל עבודה, סל מחזור, גיבוי לפני כל שינוי רחב, וגיבוי מערכת מלא להעברה למחשב אחר.</p></div>
+      <div><h3>מדריך בתוך התוכנה</h3><p>סיורים מודרכים שמראים כל אזור בתוכנה צעד אחר צעד.</p></div>
+      <div><h3>טלפון</h3><p>אותה תוכנה גם ברוחב טלפון, מהמחשב שבסדנה דרך הרשת המקומית.</p></div>
+      <div><h3>בדיקות לפני עדכון</h3><p>כשעדכון יכול לשנות תוכנית או מידת חיתוך, הגרסה הישנה והחדשה מריצות אותה עבודה וכל קובץ מושווה.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FILMS ============ -->
+<section class="band dark" id="films">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">סרטונים</p>
+      <h2>התוכנה בפעולה</h2>
+      <p>כל מה שבסרטונים צולם בתוכנה עצמה.</p>
+    </div>
+    <div class="videos">
+      <figure class="video">
+        <div class="frame"><video controls preload="none" playsinline poster="assets/video/short-he.jpg"><source src="assets/video/short-he.mp4" type="video/mp4"></video></div>
+        <figcaption><b>HORUS בדקה</b><span class="meta">1:00 · עברית</span></figcaption>
+      </figure>
+      <figure class="video">
+        <div class="frame"><video controls preload="none" playsinline poster="assets/video/film-he.jpg"><source src="assets/video/film-he.mp4" type="video/mp4"></video></div>
+        <figcaption><b>הסרט המלא</b><span class="meta">5:22 · עברית · העוזר, התכנון, הארונות והייצור</span></figcaption>
+      </figure>
+    </div>
+    <div class="credit">
+      מוזיקה בסרטונים:
+      <span class="ltr">An Epic Story by MaxKoMusic | <a href="https://maxkomusic.com/" rel="noopener noreferrer">https://maxkomusic.com/</a><br>
+      Music promoted by <a href="https://www.chosic.com/free-music/all/" rel="noopener noreferrer">https://www.chosic.com/free-music/all/</a><br>
+      Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)<br>
+      <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener noreferrer">https://creativecommons.org/licenses/by-sa/3.0/</a></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LICENCES ============ -->
+<section class="band alt" id="licences">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">רישיונות</p>
+      <h2>שלושה רישיונות, לפי מי שעובד בתוכנה</h2>
+      <p>בכל רישיון חמש רמות, וכל רמה כוללת את שלפניה. העוזר כלול בכל רישיון. הרישיון נשמר בחשבון, נכנסים עם דוא"ל וסיסמה, והתוכנה פועלת עד 14 יום בלי אינטרנט.</p>
+    </div>
+    <div class="plans">
+      <article class="plan">
+        <h3>מעצב פנים</h3>
+        <p class="who">למי שמתכנן ומציג</p>
+        <p>מטבחים וחדרים, תלת־ממד והליכה בחדר, רינדור, שרטוטים להדפסה ועוזר AI.</p>
+      </article>
+      <article class="plan">
+        <h3>נגר</h3>
+        <p class="who">למי שמתכנן ובונה</p>
+        <p>הכלים של מעצב הפנים, ובנוסף שיטות בנייה, סגנונות דלת וספריית פרזול, רשימות חיתוך, מדבקות ונסטינג.</p>
+      </article>
+      <article class="plan">
+        <h3>רישיון כולל</h3>
+        <p class="who">למפעל כולו</p>
+        <p>הכלים של הנגר, ובנוסף חיבור לכרסומת ולמכונות נוספות, לימוד מכונות, רצפת ייצור, ERP ורכש.</p>
+      </article>
+    </div>
+    <p class="plans-note">את הרישיון ואת הרמה בוחרים בבקשה שנשלחת מתוך התוכנה. <a href="trial.html">איך מבקשים גרסת ניסיון</a></p>
+  </div>
+</section>
+
+<!-- ============ TRIAL ============ -->
+<section class="band dark" id="trial">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">גרסת ניסיון</p>
+      <h2>מתחילים בגרסת הניסיון</h2>
+      <p>גרסת הניסיון מגיעה עם ספרייה מוכנה: חומרים, פרזול, שיטות בנייה וסגנונות דלת.</p>
+    </div>
+    <div class="trial">
+      <div>
+      <ol class="steps">
+        <li><b>מורידים ומחלצים</b><p>מורידים את קובץ ה־ZIP ומחלצים את כולו לתיקייה.</p></li>
+        <li><b>מתקינים</b><p>לחיצה כפולה על <span class="ltr">Install.cmd</span>. אין צורך בהרשאות מנהל. HORUS נפתח בסוף ההתקנה, עם קיצור דרך בשולחן העבודה.</p></li>
+        <li><b>מבקשים ניסיון</b><p>במסך הרישיון שבתוכנה ממלאים דוא"ל וסיסמה ושולחים בקשה. אחרי האישור גרסת הניסיון פתוחה 14 יום.</p></li>
+        <li><b>עובדים</b><p>נכנסים עם הדוא"ל והסיסמה שבחרתם. בסוף הניסיון אפשר לבקש רישיון מאותו מסך, ושום דבר אינו נמחק.</p></li>
+      </ol>
+      <a class="btn ghost req-link" href="trial.html">בקשת גרסת ניסיון: כל הפרטים</a>
+      </div>
+      <div class="trial-box">
+        <h3>מה פתוח בניסיון</h3>
+        <ul>
+          <li>תכנון חדרים, מטבחים, ארונות קיר ובגדים, אמבטיה וחדר שינה</li>
+          <li>תלת־ממד, הליכה בחדר, סרטון הליכה ורינדור</li>
+          <li>תוכניות וחזיתות עם מידות להדפסה, וסט שרטוטים</li>
+          <li>קטלוגים של יצרנים, ייבוא עבודות ולקוחות</li>
+          <li>העוזר: עבודה משרטוט, שינויים, סקירה וקריאת מסמכים</li>
+        </ul>
+        <a class="btn primary" href="https://github.com/bravh/HORUS/releases/latest/download/HORUS-Trial.zip"><svg aria-hidden="true"><use href="#i-down"/></svg>הורדת גרסת ניסיון</a>
+        <p class="small">למחשב PC של 64 ביט. הכלים של הנגריה והמפעל מוצגים בגרסה ומסומנים כסגורים, עם שם הרישיון שפותח אותם. בהפעלה הראשונה המחשב עשוי להזהיר על תוכנה שהורדה מהאינטרנט: לוחצים "More info" ואז "Run anyway".</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="lockup mini" role="img" aria-label="HORUS, DESIGN INTELLIGENCE" style="margin:0">
+      <svg viewBox="270 40 455 200" aria-hidden="true"><use href="#emblem"/></svg>
+      <div class="word" aria-hidden="true">HORUS</div>
+      <div class="tag" aria-hidden="true">DESIGN INTELLIGENCE</div>
+    </div>
+    <div>
+      <h4>רישיון</h4>
+      <p>גרסת ניסיון ורישיון מבקשים מתוך HORUS, במסך הרישיון.</p>
+      <a class="btn foot" href="trial.html">בקשת רישיון</a>
+    </div>
+    <p class="legal">HORUS · DESIGN INTELLIGENCE · BY BoRa_Dev. שמות היצרנים וסימני המסחר שבדף שייכים לבעליהם, והם מופיעים רק כדי לזהות את המוצרים שבספרייה. הדף אינו משתמש בעוגיות, אינו שומר נתונים ואינו טוען דבר מאתרים אחרים.</p>
+  </div>
+</footer>
+
+<div class="viewer" role="dialog" aria-modal="true" aria-label="תמונה"><button type="button">סגירה ✕</button><img alt=""><p></p></div>
+<script src="assets/site.js"></script>
+</body>
+</html>
