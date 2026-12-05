@@ -6,7 +6,7 @@
 
 <p dir="rtl">תכנון מטבחים, ארונות וחדרים, הצגה ללקוח בתלת־ממד ותוכניות למכונות, עם עוזר בינה מלאכותית בתוך התוכנה.</p>
 
-<h3 dir="rtl"><a href="https://github.com/bravh/HORUS/releases/latest/download/HORUS-Trial.zip">⬇ הורדת גרסת הניסיון</a> · <a href="https://bravh.github.io/HORUS/trial.html">בקשת גרסת ניסיון ל־14 יום</a></h3>
+<h3 dir="rtl"><a href="https://bravh.github.io/HORUS/trial.html">בקשת רישיון ניסיון ל־14 יום</a></h3>
 
 <sub>Windows 10 / 11 · התקנה בלי הרשאות מנהל · עדכונים אוטומטיים</sub>
 
