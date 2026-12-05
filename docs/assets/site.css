@@ -274,3 +274,37 @@ footer .btn.foot:hover { background: #c6f1ff; }
   .head h2 { font-size: 26px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* ---------- trial request form (assets/trial-form.js) ---------- */
+.req-form { background: var(--night-2); border: 1px solid rgba(155, 221, 249, .18); border-radius: var(--radius); padding: 28px 26px; }
+.req-form h3 { font-size: 20px; color: #fff; margin-bottom: 14px; }
+.req-form .f { display: grid; gap: 5px; margin-top: 12px; }
+.req-form label { font-size: 14px; color: #b1c2d3; }
+.req-form input[type=text], .req-form input[type=email], .req-form input[type=tel], .req-form input[type=password], .req-form textarea {
+  width: 100%; font: inherit; font-size: 16px; color: #fff; background: var(--night); border: 1px solid rgba(155, 221, 249, .3); border-radius: 8px; padding: 9px 11px;
+}
+.req-form textarea { min-height: 76px; resize: vertical; }
+.req-form input:focus, .req-form textarea:focus { outline: 2px solid var(--ice); outline-offset: 1px; }
+.req-form .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.req-form .hint { font-size: 13px; color: #8ea3b8; }
+.req-form .consent { display: flex; gap: 10px; align-items: flex-start; margin-top: 16px; font-size: 14px; color: #b1c2d3; }
+.req-form .consent input { margin-top: 4px; }
+.req-form .btn { width: 100%; justify-content: center; margin-top: 18px; border: 0; cursor: pointer; font: inherit; font-weight: 700; }
+.req-form .btn:disabled { opacity: .6; cursor: default; }
+.form-status { margin-top: 14px; font-size: 15px; min-height: 1.4em; }
+.form-status.err { color: #ffb4a8; }
+.form-status.ok { color: var(--ice); }
+.req-done { font-size: 18px; color: #fff; padding: 12px 0; }
+@media (max-width: 640px) { .req-form .two { grid-template-columns: 1fr; } }
+
+/* portrait feature videos */
+.vhead { display: grid; grid-template-columns: minmax(220px, 300px) 1fr; gap: 36px; align-items: center; margin-top: 56px; }
+.vtext h3 { font-size: 22px; margin-bottom: 8px; }
+.vtext p { color: #a9bbcd; }
+.vsub { margin: 56px 0 20px; font-size: 20px; }
+.vgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.video.portrait .frame { aspect-ratio: 9 / 16; }
+.video.portrait figcaption b { font-size: 15.5px; }
+@media (max-width: 1100px) { .vgrid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 800px) { .vgrid { grid-template-columns: repeat(2, 1fr); gap: 16px; } .vhead { grid-template-columns: 1fr; gap: 20px; } .vhead .video { max-width: 320px; margin-inline: auto; } }
+@media (max-width: 520px) { .vgrid { grid-template-columns: 1fr; } .vgrid .video { max-width: 320px; margin-inline: auto; width: 100%; } }

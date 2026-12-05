@@ -7,14 +7,14 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HORUS">
 <meta property="og:title" content="HORUS · Request a trial">
-<meta property="og:description" content="A 14-day HORUS trial: download, install and send the request from inside the program.">
+<meta property="og:description" content="Request a 14-day HORUS trial: fill in a form and, after approval, receive a personal download link that works once by e-mail.">
 <meta property="og:url" content="https://bravh.github.io/HORUS/en/trial.html">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://bravh.github.io/HORUS/thumb-v2.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="Request a 14-day HORUS trial: download, install and send the request from inside the program.">
+<meta name="description" content="Request a 14-day HORUS trial: fill in a form and, after approval, receive a personal download link that works once by e-mail.">
 <meta name="referrer" content="no-referrer">
 <link rel="alternate" hreflang="he" href="../trial.html">
 <link rel="stylesheet" href="../assets/site.css">
@@ -68,56 +68,36 @@
     <div class="head">
       <p class="eyebrow">Licence request</p>
       <h1>Request a 14-day trial</h1>
-      <p>The trial is open for 14 days from the day it is approved. You send the request from inside HORUS after installing it, so the licence is tied to the computer you work on. No payment and no commitment.</p>
+      <p>Fill in the form and the request reaches us. After approval you receive a personal HORUS download link by e-mail, a link that works once. The trial is open for 14 days from the day it is approved. No payment and no commitment.</p>
     </div>
     <div class="trial">
       <ol class="steps">
-        <li><b>Download and install</b><p>Download the ZIP file, extract all of it to a folder and double-click <span class="ltr">Install.cmd</span>. No administrator rights are needed.</p></li>
-        <li><b>Open HORUS</b><p>On the first start you see "Start with a trial". Press "Request a trial".</p></li>
-        <li><b>Fill in and send</b><p>Your name, e-mail, the package you are interested in and a password you choose. Press "Send the trial request".</p></li>
-        <li><b>Approval</b><p>The request is approved and the trial opens for 14 days. While you wait, the screen shows the request number and its status, and you can press "Check now".</p></li>
-        <li><b>Sign in and work</b><p>After approval you sign in with the e-mail and the password you chose. At the end of the trial you can request a licence from the same screen, and nothing you made is deleted.</p></li>
+        <li><b>Fill in the form</b><p>Name, e-mail, phone, a password you choose, and notes if you like. You will use the password in the program.</p></li>
+        <li><b>Approval</b><p>The request reaches us and is approved. No payment and no commitment.</p></li>
+        <li><b>An e-mail with a download link</b><p>After approval we send you an e-mail with a personal download link that works once: after the download has finished it no longer works.</p></li>
+        <li><b>Install</b><p>Download the ZIP file, extract all of it to a folder and double-click <span class="ltr">Install.cmd</span>. No administrator rights are needed. On the first start the computer may warn about a program downloaded from the internet: press "More info", then "Run anyway".</p></li>
+        <li><b>Sign in and work</b><p>Sign in with the e-mail and the password you chose. The trial is open for 14 days from the day it is approved.</p></li>
       </ol>
-      <div class="trial-box">
-        <h3>Get started</h3>
-        <p class="lead-s">The download holds the program and its ready library: materials, hardware, construction methods and door styles.</p>
-        <a class="btn primary" href="https://github.com/bravh/HORUS/releases/latest/download/HORUS-Trial.zip"><svg aria-hidden="true"><use href="#i-down"/></svg>Download the trial</a>
-        <p class="small">For a 64-bit PC. On the first start the computer may warn about a program downloaded from the internet: press "More info", then "Run anyway".</p>
-      </div>
+      <form class="req-form" id="trial-form" novalidate>
+        <h3>Request a 14-day trial</h3>
+        <div class="f"><label for="tf-name">Full name</label><input id="tf-name" name="name" type="text" autocomplete="name" maxlength="120" required></div>
+        <div class="f"><label for="tf-company">Business (optional)</label><input id="tf-company" name="company" type="text" autocomplete="organization" maxlength="120"></div>
+        <div class="two">
+          <div class="f"><label for="tf-email">E-mail</label><input id="tf-email" name="email" type="email" class="ltr" autocomplete="email" maxlength="120" required></div>
+          <div class="f"><label for="tf-phone">Phone (optional)</label><input id="tf-phone" name="phone" type="tel" class="ltr" autocomplete="tel" maxlength="40"></div>
+        </div>
+        <div class="f"><label for="tf-notes">Notes (optional)</label><textarea id="tf-notes" name="notes" maxlength="2000"></textarea></div>
+        <div class="two">
+          <div class="f"><label for="tf-pw">Password</label><input id="tf-pw" name="password" type="password" class="ltr" autocomplete="new-password" minlength="8" required></div>
+          <div class="f"><label for="tf-pw2">Repeat the password</label><input id="tf-pw2" name="repeat" type="password" class="ltr" autocomplete="new-password" minlength="8" required></div>
+        </div>
+        <p class="hint">At least 8 characters. You choose it now and sign in to the program with it after approval. It is encrypted in your browser and is never sent as typed.</p>
+        <label class="consent"><input type="checkbox" name="consent" required><span>I agree that the details I filled in are kept to handle and approve the request and to send me a download link.</span></label>
+        <button type="submit" class="btn primary">Send the request</button>
+        <p class="form-status" id="trial-status" role="status" aria-live="polite"></p>
+      </form>
+      <p class="req-done" id="trial-done" role="status" hidden></p>
     </div>
-  </div>
-</section>
-
-<section class="band" id="form">
-  <div class="wrap req-grid">
-    <div class="head">
-      <p class="eyebrow">The request</p>
-      <h2>What the request asks for</h2>
-      <p>The form is inside HORUS, on the licence screen. It asks only what is needed to open the trial for you.</p>
-      <ul class="req-list">
-        <li><b>Full name and e-mail.</b> Company, phone and notes are optional.</li>
-        <li><b>The package you are interested in.</b> The licence and the level you want to try.</li>
-        <li><b>A password of at least 8 characters.</b> You choose it now and sign in with it after approval. It is kept only in encrypted form.</li>
-      </ul>
-    </div>
-    <figure class="mock">
-      <div class="mock-card" aria-hidden="true">
-        <div class="mock-title">Request a trial</div>
-        <div class="mock-seg"><span class="on">Trial version</span><span>Subscription</span></div>
-        <div class="mock-h">Your details</div>
-        <div class="mock-f"><span>Full name</span><i></i></div>
-        <div class="mock-f"><span>Company</span><i></i></div>
-        <div class="mock-f"><span>E-mail</span><i></i></div>
-        <div class="mock-f"><span>Phone</span><i></i></div>
-        <div class="mock-h">The package you are interested in</div>
-        <div class="mock-seg three"><span class="on">Interior designer</span><span>Carpenter</span><span>Complete licence</span></div>
-        <div class="mock-h">Password</div>
-        <div class="mock-f"><span>Password (at least 8 characters)</span><i></i></div>
-        <div class="mock-f"><span>Repeat the password</span><i></i></div>
-        <div class="mock-btn">Send the trial request</div>
-      </div>
-      <figcaption>The form inside HORUS, in short. The request is sent from the program, not from this page.</figcaption>
-    </figure>
   </div>
 </section>
 
@@ -160,11 +140,12 @@
     </div>
     <div>
       <h4>Licence</h4>
-      <p>A trial and a licence are requested from inside HORUS, on the licence screen.</p>
+      <p>A trial is requested with the form on this page. After approval a personal download link that works once is sent by e-mail.</p>
       <a class="btn foot" href="index.html">Back to the main page</a>
     </div>
-    <p class="legal">HORUS · DESIGN INTELLIGENCE · BY BoRa_Dev. Makers' names and trademarks on this site belong to their owners and appear only to identify the products in the library. This page uses no cookies, stores no data and loads nothing from other sites.</p>
+    <p class="legal">HORUS · DESIGN INTELLIGENCE · BY BoRa_Dev. Makers' names and trademarks on this site belong to their owners and appear only to identify the products in the library. This page uses no cookies, and loads nothing from other sites. The details in the form are sent only when you press "Send the request", and only to handle the request.</p>
   </div>
 </footer>
+<script src="../assets/trial-form.js"></script>
 </body>
 </html>
