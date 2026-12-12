@@ -28,6 +28,14 @@
     viewer.addEventListener('click', function (e) { if (e.target !== big) close(); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && viewer.classList.contains('open')) close(); });
   }
+  // the presenter on the front starts without sound (browsers require it); one press starts it again with sound
+  var un = document.querySelector('.unmute');
+  if (un) {
+    var talk = document.getElementById(un.getAttribute('data-video'));
+    var p = talk.play(); if (p && p.catch) p.catch(function () {});
+    un.addEventListener('click', function () { talk.muted = false; talk.currentTime = 0; talk.play(); un.hidden = true; });
+    talk.addEventListener('volumechange', function () { if (!talk.muted && talk.volume > 0) un.hidden = true; });
+  }
   document.addEventListener('play', function (e) {
     var vids = document.querySelectorAll('video[controls]');
     for (var i = 0; i < vids.length; i++) if (vids[i] !== e.target) vids[i].pause();

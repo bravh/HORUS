@@ -98,6 +98,15 @@ p { margin: 0; }
   border: 1px solid rgba(155, 221, 249, .18); box-shadow: 0 30px 80px rgba(0, 0, 0, .45); aspect-ratio: 16 / 9;
 }
 .hero-media video { width: 100%; height: 100%; object-fit: cover; }
+.hero-media.in-page { margin-bottom: 56px; box-shadow: none; }
+.hero-talk { margin: 0 auto; width: min(350px, 100%); }
+.hero-talk .frame { position: relative; aspect-ratio: 9 / 16; border-radius: 18px; overflow: hidden; background: var(--night-2); border: 1px solid rgba(155, 221, 249, .28); box-shadow: 0 30px 80px rgba(0, 0, 0, .5); }
+.hero-talk video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hero-talk .unmute { position: absolute; top: 12px; inset-inline-start: 12px; display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border: 0; border-radius: 999px; background: rgba(11, 16, 27, .86); color: #fff; font: 600 15px/1.2 var(--font); cursor: pointer; }
+.hero-talk .unmute:hover { background: var(--accent); }
+.hero-talk .unmute svg { width: 18px; height: 18px; }
+.hero-talk .unmute[hidden] { display: none; }
+.hero-talk figcaption { margin-top: 12px; text-align: center; font-size: 14px; color: #8ea3b8; }
 
 /* ---------- flow strip ---------- */
 .flow { background: var(--night-2); color: #cfdbe7; border-top: 1px solid rgba(155, 221, 249, .1); }
@@ -253,6 +262,7 @@ footer .btn.foot:hover { background: #c6f1ff; }
   .nav { display: none; }
   .lang { margin-inline-start: auto; }
   .hero { padding: 40px 0 48px; }
+  .hero-talk { order: -1; width: min(320px, 82vw); }
   .hero .wrap, .feature, .trial, .videos { grid-template-columns: 1fr; gap: 28px; }
   .feature.flip > .shot { order: 0; }
   .feature + .feature { margin-top: 52px; }
