@@ -36,7 +36,7 @@
     un.addEventListener('click', function () { talk.muted = false; talk.currentTime = 0; talk.play(); un.hidden = true; });
     talk.addEventListener('volumechange', function () { if (!talk.muted && talk.volume > 0) un.hidden = true; });
   }
-  document.addEventListener('play', function (e) {
+  document.addEventListener('play', function (e) { if (!e.target.controls) return;
     var vids = document.querySelectorAll('video[controls]');
     for (var i = 0; i < vids.length; i++) if (vids[i] !== e.target) vids[i].pause();
   }, true);
